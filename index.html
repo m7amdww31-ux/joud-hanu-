@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>جود وحنو ✦</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=El+Messiri:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{min-height:100%;width:100%;}
+  body{
+    min-height:100vh;display:flex;justify-content:center;align-items:center;
+    background:
+      radial-gradient(ellipse at 50% 28%, rgba(120,180,255,.16), transparent 55%),
+      radial-gradient(ellipse at 50% 30%, #16314f 0%, #0e1d33 48%, #060b16 100%);
+    font-family:"El Messiri",Tahoma,sans-serif;position:relative;overflow:hidden;padding:34px;
+  }
+  body::after{content:"";position:absolute;inset:0;pointer-events:none;
+    box-shadow:inset 0 0 220px rgba(0,0,0,.78);}
+
+  .orb{position:absolute;border-radius:50%;filter:blur(14px);opacity:.30;pointer-events:none;
+    background:radial-gradient(circle,#9fd0ff,transparent 70%);animation:drift 16s ease-in-out infinite alternate;}
+  @keyframes drift{from{transform:translate(0,0);}to{transform:translate(30px,-40px);}}
+
+  .float{position:fixed;bottom:-40px;animation:rise linear forwards;pointer-events:none;z-index:2;}
+  @keyframes rise{0%{transform:translateY(0) rotate(0);opacity:0;}14%{opacity:1;}
+    100%{transform:translateY(-118vh) rotate(40deg);opacity:0;}}
+  .dust{position:fixed;bottom:-10px;width:4px;height:4px;border-radius:50%;
+    background:radial-gradient(circle,#fff,#e8c372);box-shadow:0 0 8px #e8c372;
+    animation:rise linear forwards;pointer-events:none;z-index:2;}
+
+  .frame{position:absolute;inset:22px;border:1.5px solid rgba(224,178,110,.5);border-radius:20px;
+    pointer-events:none;box-shadow:inset 0 0 80px rgba(224,178,110,.07);z-index:4;}
+  .frame i{position:absolute;width:54px;height:54px;border:2px solid #e0b26e;}
+  .frame i.tl{top:-2px;left:-2px;border-right:0;border-bottom:0;border-radius:18px 0 0 0;}
+  .frame i.tr{top:-2px;right:-2px;border-left:0;border-bottom:0;border-radius:0 18px 0 0;}
+  .frame i.bl{bottom:-2px;left:-2px;border-right:0;border-top:0;border-radius:0 0 0 18px;}
+  .frame i.br{bottom:-2px;right:-2px;border-left:0;border-top:0;border-radius:0 0 18px 0;}
+
+  .stage{position:relative;z-index:5;display:flex;flex-direction:column;
+    align-items:center;gap:20px;text-align:center;max-width:660px;padding:0 22px;}
+  .stage>*{opacity:0;transform:translateY(20px);animation:reveal 1s ease forwards;}
+  .stage>*:nth-child(1){animation-delay:.15s;}
+  .stage>*:nth-child(2){animation-delay:.4s;}
+  .stage>*:nth-child(3){animation-delay:.65s;}
+  .stage>*:nth-child(4){animation-delay:.9s;}
+  .stage>*:nth-child(5){animation-delay:1.15s;}
+  @keyframes reveal{to{opacity:1;transform:none;}}
+
+  .kicker{font-family:"El Messiri";font-weight:600;font-size:clamp(13px,3.4vw,17px);
+    letter-spacing:6px;color:#e6c07f;text-shadow:0 0 10px rgba(224,178,110,.3);}
+
+  .icons{font-size:clamp(34px,9vw,56px);animation:beat 1.6s ease-in-out infinite;
+    filter:drop-shadow(0 0 14px rgba(224,178,110,.5));}
+  @keyframes beat{0%,100%{transform:scale(1);}50%{transform:scale(1.1);}}
+
+  .names{font-family:"Aref Ruqaa",serif;font-weight:700;font-size:clamp(50px,13vw,104px);line-height:1.15;
+    background:linear-gradient(100deg,#b5762a 0%,#f6d98f 22%,#fff3d6 44%,#f6d98f 60%,#e1b075 80%,#ffe7c2 100%);
+    background-size:250% auto;-webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;color:transparent;
+    filter:drop-shadow(0 3px 10px rgba(0,0,0,.5));animation:reveal 1s ease .4s forwards, shine 5s linear infinite;}
+  @keyframes shine{to{background-position:250% center;}}
+
+  .flourish{display:flex;align-items:center;gap:14px;color:#e0b26e;}
+  .flourish .line{width:60px;height:1px;background:linear-gradient(90deg,transparent,#e0b26e);}
+  .flourish .line.r{background:linear-gradient(90deg,#e0b26e,transparent);}
+  .flourish .d{font-size:18px;color:#f0c98a;text-shadow:0 0 10px rgba(224,178,110,.5);}
+
+  .para{font-family:"El Messiri";font-weight:500;font-size:clamp(16px,4.4vw,23px);line-height:2.1;
+    color:#eaf3ff;background:rgba(14,29,51,.5);backdrop-filter:blur(6px);
+    border:1px solid rgba(224,178,110,.35);border-radius:22px;padding:24px 26px;
+    box-shadow:0 14px 40px rgba(0,0,0,.4),inset 0 0 40px rgba(224,178,110,.05);}
+  .para .hl{color:#ffd98f;font-weight:700;text-shadow:0 0 10px rgba(224,178,110,.3);}
+
+  #intro{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;
+    justify-content:center;align-items:center;gap:22px;cursor:pointer;
+    background:radial-gradient(ellipse at 50% 35%, #16314f, #060b16 75%);transition:opacity .9s ease;}
+  #intro.hide{opacity:0;pointer-events:none;}
+  #intro .pbtn{width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    border:2px solid #e0b26e;color:#f0c98a;font-size:38px;
+    box-shadow:0 0 30px rgba(224,178,110,.4),inset 0 0 24px rgba(224,178,110,.15);
+    animation:pulse 1.8s ease-in-out infinite;background:rgba(14,29,51,.45);}
+  @keyframes pulse{0%,100%{transform:scale(1);box-shadow:0 0 26px rgba(224,178,110,.35);}
+    50%{transform:scale(1.08);box-shadow:0 0 44px rgba(224,178,110,.6);}}
+  #intro .ptxt{font-family:"El Messiri";font-weight:600;font-size:clamp(16px,4.5vw,22px);
+    color:#e6c07f;letter-spacing:2px;text-shadow:0 0 12px rgba(224,178,110,.3);}
+  #intro .names-mini{font-family:"Aref Ruqaa",serif;font-size:clamp(30px,9vw,54px);
+    background:linear-gradient(100deg,#b5762a,#f6d98f,#ffe7c2);-webkit-background-clip:text;
+    background-clip:text;-webkit-text-fill-color:transparent;color:transparent;}
+
+  #musicBtn{position:fixed;bottom:20px;left:20px;z-index:40;width:50px;height:50px;border-radius:50%;
+    display:none;align-items:center;justify-content:center;font-size:22px;cursor:pointer;
+    background:rgba(14,29,51,.65);border:1.5px solid #e0b26e;color:#f0c98a;
+    box-shadow:0 0 16px rgba(224,178,110,.35);backdrop-filter:blur(4px);transition:transform .2s;}
+  #musicBtn:hover{transform:scale(1.1);}
+  #scwrap{position:fixed;left:-9999px;top:0;width:300px;height:80px;}
+</style>
+</head>
+<body>
+  <div id="intro">
+    <div class="names-mini">جود وحنو</div>
+    <div class="pbtn">▶</div>
+    <div class="ptxt">اضغط لتبدأ الحكاية 🎵</div>
+  </div>
+  <button id="musicBtn">🎵</button>
+  <div id="scwrap">
+    <iframe id="scplayer" allow="autoplay" frameborder="no" scrolling="no"
+      src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fumdi8ffyc8dp%2Fsets%2Fegdton3rtmlv&color=%23e0b26e&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false&visual=false"></iframe>
+  </div>
+  <script src="https://w.soundcloud.com/player/api.js"></script>
+
+  <div class="orb" style="width:220px;height:220px;top:12%;left:8%;"></div>
+  <div class="orb" style="width:160px;height:160px;bottom:14%;right:10%;animation-delay:4s;"></div>
+  <div class="frame"><i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i></div>
+
+  <div class="stage">
+    <div class="kicker">صداقةٌ لا تُنسى</div>
+    <div class="icons">🤝</div>
+    <h1 class="names">جود وحنو</h1>
+    <div class="flourish"><span class="line"></span><span class="d">❖</span><span class="line r"></span></div>
+    <p class="para">
+      <span class="hl">جود وحنو</span>… صداقةٌ بدأت بصدفة، وصارت أقوى من الزمن.
+      هو سندُها وقت التعب، وهي ضحكتُه التي لا تغيب. بينهما ثقةٌ لا تهتز،
+      وكلامٌ بلا حساب، ووقوفٌ في كل ظرف. صداقةٌ صادقةٌ لا تعرف المجاملة…
+      بس الوفاء، تكبر يومًا بعد يوم وتبقى أجمل. 🤍
+    </p>
+  </div>
+
+  <script>
+    const items=['🤍','💛','✨','⭐','🤝','💫'];
+    function fly(cls,txt){
+      const e=document.createElement('div');e.className=cls;
+      if(txt!==undefined){e.textContent=items[Math.floor(Math.random()*items.length)];
+        e.style.fontSize=(16+Math.random()*24)+'px';}
+      e.style.left=Math.random()*100+'vw';
+      const d=(cls==='dust'?6:5)+Math.random()*5;e.style.animationDuration=d+'s';
+      document.body.appendChild(e);setTimeout(()=>e.remove(),d*1000);
+    }
+    setInterval(()=>fly('float',1),440);
+    setInterval(()=>fly('dust'),240);
+  </script>
+
+  <script>
+    (function(){
+      var widget = SC.Widget(document.getElementById('scplayer'));
+      var playing = false;
+      var intro = document.getElementById('intro');
+      var btn = document.getElementById('musicBtn');
+      function start(){
+        intro.classList.add('hide');
+        setTimeout(function(){ intro.style.display='none'; }, 900);
+        btn.style.display='flex';
+        try{ widget.play(); playing=true; btn.textContent='🎵'; }catch(e){}
+      }
+      intro.addEventListener('click', start);
+      btn.addEventListener('click', function(){
+        if(playing){ widget.pause(); playing=false; btn.textContent='🔇'; }
+        else{ widget.play(); playing=true; btn.textContent='🎵'; }
+      });
+    })();
+  </script>
+</body>
+</html>
